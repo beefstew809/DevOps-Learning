@@ -41,7 +41,7 @@ services:
       - redis:/data
   
   authentik-server:
-    image: ghcr.io/goauthentik/server:2026.8.7@sha256:8ede2075ea00592e74ebcbe2d61f6ec850acf655a606ebf6ddacd74e857444fb
+    image: ghcr.io/goauthentik/server:2026.11.0@sha256:97777917c6bbce8a012d40d09f821ff8b02085ac917852cfc8d6633b9795ce76
     container_name: authentik-server
     security_opt:
       - no-new-privileges:true
@@ -87,7 +87,7 @@ services:
 
  
   authentik-worker:
-    image: ghcr.io/goauthentik/server:2026.8.7@sha256:8ede2075ea00592e74ebcbe2d61f6ec850acf655a606ebf6ddacd74e857444fb
+    image: ghcr.io/goauthentik/server:2026.11.0@sha256:97777917c6bbce8a012d40d09f821ff8b02085ac917852cfc8d6633b9795ce76
     container_name: authentik-worker
     security_opt:
       - no-new-privileges:true
