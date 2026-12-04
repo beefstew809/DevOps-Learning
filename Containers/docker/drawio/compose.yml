@@ -1,6 +1,6 @@
 services:
   drawio:
-    image: jgraph/drawio:32.7.4@sha256:921c8c2e76778765e37632086c45de50176ff5f17c5b123ff6c1f8dbf96b4da5
+    image: jgraph/drawio:32.7.10@sha256:42dfbf47d6076a83a4db0f9bebffd4d76862be2c9a9351ad9e7d9bed290b31d6
     container_name: drawio
     networks:
       - proxy
