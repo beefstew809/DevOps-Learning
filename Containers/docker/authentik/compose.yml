@@ -23,7 +23,7 @@ services:
       - $DOCKERDIR/.env
   
   authentik-redis:
-    image: docker.io/library/redis:alpine@sha256:87c61606a75b9881ae72965b6c1e3a6d676294877cad108035812c34b06b7434
+    image: docker.io/library/redis:alpine@sha256:2bde1a2433be5f310d1be735ac9024348caee9e03de84e20f17bc324d8c04177
     container_name: authentik-redis
     command: --save 60 1 --loglevel warning
     security_opt:
