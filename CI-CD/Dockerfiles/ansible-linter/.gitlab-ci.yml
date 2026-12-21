@@ -28,7 +28,7 @@ lint-ansible-linter:
 
 .build_template: &build_template
   stage: build
-  image: quay.io/podman/stable:v6.2.1@sha256:101e9b51a315c945d47329cce6adf233eef0fcc0837b88c4bfd499ad487f33d0
+  image: quay.io/podman/stable:v6.2.1@sha256:5053a614b9c12f180179fc719170d03981f412f58b022205c422dd5a2ea4b63e
   scripts:
     - cd $DOCKERFILEDIR
     - echo $REGISTRY_PASSWORD | podman login $REGISTRY --username $REGISTRY_USERNAME --password-stdin
