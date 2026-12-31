@@ -10,7 +10,7 @@ variables:
 
 .lint_template: &lint_template
   stage: lint
-  image: ghcr.io/hadolint/hadolint:v2.17.0@sha256:fcfb13bca1f605f3eb57d6afe57feb3451d1d4cbdfee1d3bdeeb3e7275b0f569
+  image: ghcr.io/hadolint/hadolint:v2.20.0@sha256:7e7f666cce0dbb21a0e4b0fea3de46ad2bb721202c45ec6653412292fce94d42
   scripts:
     - cd $DOCKERFILEDIR
     - hadolint Dockerfile
